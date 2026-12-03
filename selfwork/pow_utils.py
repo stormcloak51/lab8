@@ -46,4 +46,5 @@ def benchmark_power(base: float = 2.0, exp: int = 20, runs: int = 10000) -> None
     print(f"Оператор ** ({runs} запусков): {builtin_time:.6f} сек")
 
 
-benchmark_power()
+if __name__ == "__main__":
+    benchmark_power()

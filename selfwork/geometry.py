@@ -17,7 +17,9 @@ def triangle_area(base: float, height: float) -> float:
 
 
 # tests
-
-print(f"Площадь круга при R=5: {circle_area(5)}")
-print(f"Площадь прямоугольника при ширине = 5, длине = 2: {rectangle_area(5, 2)}")
-print(f"Площадь треугольника при высоте = 5, основании = 10: {triangle_area(10, 5)}")
+if __name__ == "__main__":
+    print(f"Площадь круга при R=5: {circle_area(5)}")
+    print(f"Площадь прямоугольника при ширине = 5, длине = 2: {rectangle_area(5, 2)}")
+    print(
+        f"Площадь треугольника при высоте = 5, основании = 10: {triangle_area(10, 5)}"
+    )
