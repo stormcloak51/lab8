@@ -1,0 +1,23 @@
+"""Модуль для вычисления площади круга, прямоугольника, треугольника"""
+
+
+def circle_area(radius: float, pi: float = 3.14159) -> float:
+    """Вычисляет площадь круга по радиусу и заданной точности числа pi."""
+    return pi * radius**2
+
+
+def rectangle_area(width: float, height: float) -> float:
+    """Вычисляет площадь прямоугольника по ширине и высоте."""
+    return width * height
+
+
+def triangle_area(base: float, height: float) -> float:
+    """Вычисляет площадь треугольника по основанию и высоте."""
+    return 0.5 * base * height
+
+
+# tests
+
+print(f"Площадь круга при R=5: {circle_area(5)}")
+print(f"Площадь прямоугольника при ширине = 5, длине = 2: {rectangle_area(5, 2)}")
+print(f"Площадь треугольника при высоте = 5, основании = 10: {triangle_area(10, 5)}")
