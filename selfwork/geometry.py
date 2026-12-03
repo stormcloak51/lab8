@@ -3,16 +3,22 @@
 
 def circle_area(radius: float, pi: float = 3.14159) -> float:
     """Вычисляет площадь круга по радиусу и заданной точности числа pi."""
+    if radius < 0:
+        raise ValueError("Значение радиуса не может быть отрицательным")
     return pi * radius**2
 
 
 def rectangle_area(width: float, height: float) -> float:
     """Вычисляет площадь прямоугольника по ширине и высоте."""
+    if width <= 0 or height <= 0:
+        raise ValueError("Стороны прямоугольника должны быть положительными")
     return width * height
 
 
 def triangle_area(base: float, height: float) -> float:
     """Вычисляет площадь треугольника по основанию и высоте."""
+    if base <= 0 or height <= 0:
+        raise ValueError("Основание и высота должны быть положительными")
     return 0.5 * base * height
 
 
